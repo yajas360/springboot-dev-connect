@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Local Data & Secrets ###
+.data/
+application-secrets.properties
+.env
